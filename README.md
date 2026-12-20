@@ -65,16 +65,6 @@ Aplicación web desarrollada en equipo junto a 4 estudiantes para centralizar ap
 - Organización estructurada por carrera y materia con búsqueda ágil y carga de recursos.
 - Trabajo colaborativo con control de versiones en Git/GitHub y despliegue en producción.
 
-### 3. [Portfolio Personal](https://lorenzo-lopez.netlify.app/)
-> **React · Vite · Tailwind CSS**
-
-Sitio web personal enfocado en mostrar mis proyectos, stack técnico, experiencia y formas de contacto directo de manera limpia y responsive.
-
-### 4. NexoGim Landing Page
-> **React · Tailwind CSS · Cloudflare Pages**
-
-Página comercial de **NexoGim** diseñada para conversión: prueba gratuita de 1 mes, comparativa de planes, acceso a demo interactiva, preguntas frecuentes y onboarding directo por WhatsApp.
-
 ---
 
 ## Estadísticas de GitHub
